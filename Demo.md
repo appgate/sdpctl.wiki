@@ -5,3 +5,7 @@
 ## appgatectl appliance subcommands
 
 [![asciicast](https://asciinema.org/a/byQdZSP4p6DNfEdyRPdgqanBg.svg)](https://asciinema.org/a/byQdZSP4p6DNfEdyRPdgqanBg)
+
+## appgatectl appliance upgrade prepare
+
+[![asciicast](https://asciinema.org/a/nLWRzFaeEuNCITt8Z8j703UIQ.svg)](https://asciinema.org/a/nLWRzFaeEuNCITt8Z8j703UIQ)

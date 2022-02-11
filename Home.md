@@ -1,1 +1,1 @@
-Welcome to the appgatectl wiki!
+Welcome to the sdpctl wiki!

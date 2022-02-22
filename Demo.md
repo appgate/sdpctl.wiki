@@ -1,16 +1,15 @@
 ## sdpctl configure
 
-[![asciicast](https://asciinema.org/a/TwXA81SXUHI77PlZXhjQtwNw9.svg)](https://asciinema.org/a/TwXA81SXUHI77PlZXhjQtwNw9)
+[![asciicast](https://asciinema.org/a/T2As53FR4hRHS3ELPgDrq8nJb.svg)](https://asciinema.org/a/T2As53FR4hRHS3ELPgDrq8nJb)
 
 ## sdpctl appliance subcommands
 
-[![asciicast](https://asciinema.org/a/2h7fdePa1gvZ9UuLZ9GCISq03.svg)](https://asciinema.org/a/2h7fdePa1gvZ9UuLZ9GCISq03)
+[![asciicast](https://asciinema.org/a/w9wKWv2P987lDb20KAkmGWjaE.svg)](https://asciinema.org/a/w9wKWv2P987lDb20KAkmGWjaE)
 
 ## sdpctl appliance backup
-[![asciicast](https://asciinema.org/a/GDKR94BMKC8kBUzSD34xYdJzp.svg)](https://asciinema.org/a/GDKR94BMKC8kBUzSD34xYdJzp)
+[![asciicast](https://asciinema.org/a/uZS3YrdH5CCnlcPXQ5Mg5cghU.svg)](https://asciinema.org/a/uZS3YrdH5CCnlcPXQ5Mg5cghU)
 
 ## sdpctl appliance upgrade
-
 ###  sdpctl appliance upgrade prepare
 [![asciicast](https://asciinema.org/a/Pt3cz1ozq5kOxHq2hxHF4Yd0e.svg)](https://asciinema.org/a/Pt3cz1ozq5kOxHq2hxHF4Yd0e)
 ###  sdpctl appliance upgrade complete
